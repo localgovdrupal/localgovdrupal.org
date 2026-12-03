@@ -2,6 +2,8 @@ uuid: 76c1918a-cd7e-4341-a6f6-bfc01cb88e7c
 langcode: en
 status: false
 dependencies:
+  config:
+    - node.type.localgov_subsites_overview
   module:
     - node
 _core:
@@ -14,7 +16,6 @@ selection_criteria:
   b7733dd9-c007-410f-94cb-896af2a94006:
     id: 'entity_bundle:node'
     negate: false
-    uuid: b7733dd9-c007-410f-94cb-896af2a94006
     context_mapping:
       node: node
     bundles:

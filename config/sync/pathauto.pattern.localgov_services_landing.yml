@@ -2,6 +2,8 @@ uuid: 63a1ea4f-f089-456d-98b5-e6e97da17cfe
 langcode: en
 status: false
 dependencies:
+  config:
+    - node.type.localgov_services_landing
   module:
     - node
 _core:
@@ -14,7 +16,6 @@ selection_criteria:
   42d90085-1126-4394-9349-88a26a0317f5:
     id: 'entity_bundle:node'
     negate: false
-    uuid: 42d90085-1126-4394-9349-88a26a0317f5
     context_mapping:
       node: node
     bundles:

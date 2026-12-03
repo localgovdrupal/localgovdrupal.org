@@ -2,6 +2,8 @@ uuid: adfabf12-7a6e-4a6e-96e8-0c199fbd47ee
 langcode: en
 status: true
 dependencies:
+  config:
+    - node.type.localgov_step_by_step_page
   module:
     - node
 _core:
@@ -14,7 +16,6 @@ selection_criteria:
   e8541e26-53e0-4b3e-92eb-e13703ad3772:
     id: 'entity_bundle:node'
     negate: false
-    uuid: e8541e26-53e0-4b3e-92eb-e13703ad3772
     context_mapping:
       node: node
     bundles:

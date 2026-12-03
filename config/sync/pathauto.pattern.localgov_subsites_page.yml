@@ -2,6 +2,8 @@ uuid: 39d528f6-3afa-4b7a-91a9-ef30049b084f
 langcode: en
 status: false
 dependencies:
+  config:
+    - node.type.localgov_subsites_page
   module:
     - node
 _core:
@@ -14,7 +16,6 @@ selection_criteria:
   a17ad9f1-47e0-407c-9351-970cb7dc958c:
     id: 'entity_bundle:node'
     negate: false
-    uuid: a17ad9f1-47e0-407c-9351-970cb7dc958c
     context_mapping:
       node: node
     bundles:

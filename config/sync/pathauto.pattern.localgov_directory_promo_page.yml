@@ -2,6 +2,8 @@ uuid: 3ee8c4ac-4c48-4697-8d05-fd28f1f1ef47
 langcode: en
 status: true
 dependencies:
+  config:
+    - node.type.localgov_directory_promo_page
   module:
     - node
 _core:
@@ -14,7 +16,6 @@ selection_criteria:
   cf0a2bbc-3869-4912-a0e7-0f25ba4fcd1e:
     id: 'entity_bundle:node'
     negate: false
-    uuid: cf0a2bbc-3869-4912-a0e7-0f25ba4fcd1e
     context_mapping:
       node: node
     bundles:

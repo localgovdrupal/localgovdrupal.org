@@ -2,6 +2,9 @@ uuid: e2f555f5-bd91-4f1a-85a1-0c7a84b4c29e
 langcode: en
 status: true
 dependencies:
+  config:
+    - node.type.localgov_directories_org
+    - node.type.localgov_directories_venue
   module:
     - node
 _core:
@@ -14,7 +17,6 @@ selection_criteria:
   2c7bc04f-d12f-4105-bb70-8fe2489ddc16:
     id: 'entity_bundle:node'
     negate: false
-    uuid: 2c7bc04f-d12f-4105-bb70-8fe2489ddc16
     context_mapping:
       node: node
     bundles:

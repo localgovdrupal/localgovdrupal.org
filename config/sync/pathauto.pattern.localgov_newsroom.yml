@@ -2,6 +2,8 @@ uuid: 28176156-2aeb-4e4b-b77d-ee7ac620c1ca
 langcode: en
 status: true
 dependencies:
+  config:
+    - node.type.localgov_newsroom
   module:
     - node
 _core:
@@ -14,7 +16,6 @@ selection_criteria:
   58bd74f7-9aeb-469f-ae66-ee1acf0ac229:
     id: 'entity_bundle:node'
     negate: false
-    uuid: 58bd74f7-9aeb-469f-ae66-ee1acf0ac229
     context_mapping:
       node: node
     bundles:

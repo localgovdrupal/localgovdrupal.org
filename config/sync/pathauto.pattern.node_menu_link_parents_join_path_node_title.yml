@@ -2,6 +2,15 @@ uuid: ec42aa0b-dc85-4c4d-b7be-84b67626c3f4
 langcode: en
 status: true
 dependencies:
+  config:
+    - node.type.localgov_directory
+    - node.type.localgov_page
+    - node.type.localgov_services_landing
+    - node.type.localgov_services_page
+    - node.type.localgov_services_sublanding
+    - node.type.localgov_step_by_step_overview
+    - node.type.localgov_subsites_overview
+    - node.type.localgov_subsites_page
   module:
     - node
 id: node_menu_link_parents_join_path_node_title
@@ -12,7 +21,6 @@ selection_criteria:
   b3b3134c-36a5-4bd8-b563-399741287c09:
     id: 'entity_bundle:node'
     negate: false
-    uuid: b3b3134c-36a5-4bd8-b563-399741287c09
     context_mapping:
       node: node
     bundles:

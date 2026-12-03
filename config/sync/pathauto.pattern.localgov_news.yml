@@ -2,6 +2,8 @@ uuid: b197137c-0bdf-4862-8ee3-8950c4c64938
 langcode: en
 status: true
 dependencies:
+  config:
+    - node.type.localgov_news_article
   module:
     - node
   enforced:
@@ -17,7 +19,6 @@ selection_criteria:
   fa93e7c4-4c6f-4ed1-988b-ce660e1d6292:
     id: 'entity_bundle:node'
     negate: false
-    uuid: fa93e7c4-4c6f-4ed1-988b-ce660e1d6292
     context_mapping:
       node: node
     bundles:
