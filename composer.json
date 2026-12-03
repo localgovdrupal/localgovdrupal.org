@@ -16,7 +16,8 @@
 
     ],
     "require": {
-        "agile-collective/ac_eu_cookie_compliance_tweaks": "^1.0",
+        "agile-collective/ac_eu_cookie_compliance_tweaks": "^2.0",
+        "agile-collective/disclosure_nav": "^2.0",
         "composer/installers": "^1.10",
         "cweagans/composer-patches": "^1.6",
         "drupal/block_class": "^4.0",
@@ -25,9 +26,10 @@
         "drupal/core-project-message": "^10.2",
         "drupal/core-recommended": "^10.2",
         "drupal/devel": "^5.2",
-        "drupal/geofield_map": "^3.0",
+        "drupal/geofield": "^10.3",
+        "drupal/geofield_map": "^11.1",
         "drupal/gtm": "^1.8",
-        "drupal/hotjar": "^3.1",
+        "drupal/hotjar": "^4.0",
         "drupal/linkit": "^7.0",
         "drupal/localgov": "^3.0@alpha",
         "drupal/localgov_page": "^1.0@beta",
@@ -39,7 +41,7 @@
         "drupal/redirect": "^1.6",
         "drupal/responsive_menu": "^4.4",
         "drupal/stage_file_proxy": "^3.1",
-        "drupal/upgrade_status": "^4.0",
+        "drupal/upgrade_status": "^5.1",
         "drupal/varnish_purge": "^2.1",
         "drupal/webform": "^6.2@RC",
         "drush/drush": "^13"
