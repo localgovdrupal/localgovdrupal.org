@@ -1,0 +1,22 @@
+uuid: c911a377-7b4e-48f0-8689-bc95633d81fe
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.localgov_newsroom
+id: node.localgov_newsroom.promote
+field_name: promote
+entity_type: node
+bundle: localgov_newsroom
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean

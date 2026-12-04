@@ -8,6 +8,6 @@ _core:
   default_config_hash: uh4Qm1-_I0AQ3pojBu1RkAcbwtbFYsGfLlvflYUjhes
 id: localgov_geo.inline
 label: Inline
-description: ''
+description: null
 targetEntityType: localgov_geo
 cache: true

@@ -224,6 +224,7 @@ content:
     weight: 4
     region: content
     settings:
+      size: 60
       placeholder: ''
     third_party_settings: {  }
   localgov_directory_standfirst:

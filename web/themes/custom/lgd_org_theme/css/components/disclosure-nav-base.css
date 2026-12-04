@@ -1,3 +1,11 @@
+/**
+ * Base disclosure nav styles.
+ *
+ * Replaces the CSS shipped with the agile-collective/disclosure_nav contrib
+ * module (see libraries-override in lgd_org_theme.info.yml). That CSS adds
+ * gaps, a secondary font and an off-canvas mobile menu that this theme does
+ * not use. These are the styles from the original custom module.
+ */
 .disclosure-nav {
   background-color: #eee;
   display: flex;
@@ -96,4 +104,15 @@
 .disclosure-nav button:hover::after,
 .disclosure-nav button[aria-expanded="true"]::after {
   border-color: #fff;
+}
+
+/* The contrib module's JS toggles an .open class on sub menus. */
+.disclosure-nav ul.open {
+  display: block;
+}
+
+/* The contrib module's template adds a mobile toggle; responsive_menu is
+ * used for mobile navigation instead. */
+.c-menu-toggle {
+  display: none;
 }

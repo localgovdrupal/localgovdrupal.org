@@ -16,20 +16,24 @@
 
     ],
     "require": {
-        "agile-collective/ac_eu_cookie_compliance_tweaks": "^1.0",
+        "agile-collective/ac_eu_cookie_compliance_tweaks": "^2.0",
+        "agile-collective/disclosure_nav": "^2.0",
         "composer/installers": "^1.10",
         "cweagans/composer-patches": "^1.6",
         "drupal/block_class": "^4.0",
         "drupal/config_split": "^2.0",
-        "drupal/core-composer-scaffold": "^10.2",
-        "drupal/core-project-message": "^10.2",
-        "drupal/core-recommended": "^10.2",
+        "drupal/core-composer-scaffold": "^11.3",
+        "drupal/core-project-message": "^11.3",
+        "drupal/core-recommended": "^11.3",
         "drupal/devel": "^5.2",
-        "drupal/geofield_map": "^3.0",
+        "drupal/geofield": "^10.3",
+        "drupal/geofield_map": "^11.1",
+        "drupal/gin": "^5.0",
         "drupal/gtm": "^1.8",
-        "drupal/hotjar": "^3.1",
+        "drupal/hotjar": "^4.0",
+        "drupal/js_cookie": "^1.0",
         "drupal/linkit": "^7.0",
-        "drupal/localgov": "^3.0@alpha",
+        "drupal/localgov": "^4.0.0",
         "drupal/localgov_page": "^1.0@beta",
         "drupal/localgov_sa11y": "^1.0@beta",
         "drupal/masquerade": "^2.0@beta",
@@ -39,15 +43,15 @@
         "drupal/redirect": "^1.6",
         "drupal/responsive_menu": "^4.4",
         "drupal/stage_file_proxy": "^3.1",
-        "drupal/upgrade_status": "^4.0",
         "drupal/varnish_purge": "^2.1",
         "drupal/webform": "^6.2@RC",
-        "drush/drush": "^13"
+        "drush/drush": "^13",
+        "wikimedia/composer-merge-plugin": "^2.1"
     },
     "require-dev": {
-        "brianium/paratest": "^6.0",
+        "brianium/paratest": "^7.3",
         "drupal/coder": "^8.3",
-        "drupal/core-dev": "^10.2",
+        "drupal/core-dev": "^11.3",
         "mglaman/phpstan-drupal": "^1.0",
         "phpspec/prophecy-phpunit": "^2",
         "phpstan/phpstan": "^1.0",
@@ -70,7 +74,9 @@
             "drupal/core-project-message": true,
             "php-http/discovery": true,
             "phpstan/extension-installer": true,
-            "tbachert/spi": false
+            "symfony/runtime": true,
+            "tbachert/spi": false,
+            "wikimedia/composer-merge-plugin": true
         }
     },
     "extra": {
@@ -78,6 +84,9 @@
         "patches": {
             "drupal/layout_paragraphs": {
                 "Ensure CKEditor save buttons are visible in modal windows.": "patches/layout_paragraphs_no_save_button.patch"
+            },
+            "drupal/localgov_openreferral": {
+                "Fix 11.4 error: ListNormalizer::normalize() must be compatible (3579604)": "https://git.drupalcode.org/project/localgov_openreferral/-/commit/b0a3af620ef6b040e84ff05af148445205fe9470.diff"
             }
         },
         "patches-ignore": {
@@ -140,6 +149,9 @@
                 "  * Remove the plugin that prints this message:",
                 "      composer remove drupal/core-project-message"
             ]
+        },
+        "merge-plugin": {
+            "include": ["web/modules/contrib/js_cookie/composer.libraries.json"]
         }
 
     }

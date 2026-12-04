@@ -426,6 +426,7 @@ content:
     weight: 31
     region: content
     settings:
+      size: 60
       placeholder: ''
     third_party_settings: {  }
   localgov_contact_mobile:
@@ -433,6 +434,7 @@ content:
     weight: 29
     region: content
     settings:
+      size: 60
       placeholder: ''
     third_party_settings: {  }
   localgov_contact_office_hours:
@@ -462,6 +464,7 @@ content:
     weight: 30
     region: content
     settings:
+      size: 60
       placeholder: ''
     third_party_settings: {  }
   localgov_contact_phone:
@@ -469,6 +472,7 @@ content:
     weight: 28
     region: content
     settings:
+      size: 60
       placeholder: ''
     third_party_settings: {  }
   localgov_contact_subheading:

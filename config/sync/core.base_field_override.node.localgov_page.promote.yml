@@ -1,0 +1,22 @@
+uuid: f6683393-0ebf-45d4-8114-f882e88e76c6
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.localgov_page
+id: node.localgov_page.promote
+field_name: promote
+entity_type: node
+bundle: localgov_page
+label: 'Promoted to front page'
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: 'On'
+  off_label: 'Off'
+field_type: boolean
