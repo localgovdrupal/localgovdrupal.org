@@ -31,6 +31,7 @@
         "drupal/gin": "^5.0",
         "drupal/gtm": "^1.8",
         "drupal/hotjar": "^4.0",
+        "drupal/js_cookie": "^1.0",
         "drupal/linkit": "^7.0",
         "drupal/localgov": "^4.0.0",
         "drupal/localgov_page": "^1.0@beta",
@@ -44,7 +45,8 @@
         "drupal/stage_file_proxy": "^3.1",
         "drupal/varnish_purge": "^2.1",
         "drupal/webform": "^6.2@RC",
-        "drush/drush": "^13"
+        "drush/drush": "^13",
+        "wikimedia/composer-merge-plugin": "^2.1"
     },
     "require-dev": {
         "brianium/paratest": "^7.3",
@@ -73,7 +75,8 @@
             "php-http/discovery": true,
             "phpstan/extension-installer": true,
             "symfony/runtime": true,
-            "tbachert/spi": false
+            "tbachert/spi": false,
+            "wikimedia/composer-merge-plugin": true
         }
     },
     "extra": {
@@ -146,6 +149,9 @@
                 "  * Remove the plugin that prints this message:",
                 "      composer remove drupal/core-project-message"
             ]
+        },
+        "merge-plugin": {
+            "include": ["web/modules/contrib/js_cookie/composer.libraries.json"]
         }
 
     }
