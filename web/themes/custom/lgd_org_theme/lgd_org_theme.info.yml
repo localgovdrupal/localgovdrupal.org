@@ -53,6 +53,10 @@ libraries-extend:
 
 libraries-override:
   localgov_base/menu-main: lgd_org_theme/menu
+  disclosure_nav/tree:
+    css:
+      theme:
+        css/disclosure-nav.css: css/components/disclosure-nav-base.css
   #localgov_base/page-title-block: lgd_org_theme/page-title
 
 ckeditor5-stylesheets:
