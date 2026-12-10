@@ -304,7 +304,6 @@ display:
     position: 1
     display_options:
       display_description: 'All news (excluding featured)'
-      display_comment: 'Query is altered in localgov_news.module.'
       display_extenders: {  }
     cache_metadata:
       max-age: -1

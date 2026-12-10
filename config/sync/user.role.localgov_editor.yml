@@ -215,6 +215,7 @@ permissions:
   - 'edit terms in localgov_topic'
   - 'edit webform submissions any node'
   - 'edit webform submissions own node'
+  - 'rebuild node access permissions'
   - 'reorder entity_hierarchy children'
   - 'revert all revisions'
   - 'revert localgov_directories_org revisions'

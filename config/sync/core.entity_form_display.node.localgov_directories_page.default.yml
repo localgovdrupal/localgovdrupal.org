@@ -181,6 +181,7 @@ content:
     weight: 13
     region: content
     settings:
+      size: 60
       placeholder: ''
     third_party_settings: {  }
   localgov_directory_title_sort:

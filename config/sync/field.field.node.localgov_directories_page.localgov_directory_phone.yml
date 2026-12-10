@@ -22,5 +22,9 @@ required: false
 translatable: false
 default_value: {  }
 default_value_callback: ''
-settings: {  }
+settings:
+  default_country: ''
+  validate_phone_number: false
+  format: 0
+  country: {  }
 field_type: telephone
